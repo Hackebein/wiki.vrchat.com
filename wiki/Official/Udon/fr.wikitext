@@ -7,9 +7,7 @@
 <span id="Overview"></span>
 == Vue d'ensemble ==
 [[File:VRChatSDK_UDON_Example.gif|thumb|Un exemple de l'interface de l'Udon Node Graph, et une démonstration de son code. ''(GIF animé)'']]
-<div lang="en" dir="ltr" class="mw-content-ltr">
-Udon allows users to utilize the '''Udon Node Graph''' UI for visual scripting, and using 'noodles' to connect nodes together to create advanced scripts for [[Special:MyLanguage/Worlds|Worlds]]. Users can also traditionally code, using '''UdonSharp''' (U#), which allows the use of limited C# syntax. Udon also compiles to its own bytecode known as '''Udon Assembly''', which can be interpreted by the VRChat platform.
-</div>
+Udon permet aux utilisateurs d'utiliser l'interface '''Udon Node Graph''' pour la programmation visuelle et de relier des nœuds à l'aide de 'nouilles' afin de créer des scripts avancés pour les [[Special:MyLanguage/Worlds|Mondes]]. Les utilisateurs peuvent également coder de manière traditionnelle en utilisant '''UdonSharp''' (U#), qui permet d'utiliser une syntaxe C# limitée. Udon compile également vers son propre bytecode appelé '''Udon Assembly''', qui peut être interprété par la plateforme VRChat.
 
 <div lang="en" dir="ltr" class="mw-content-ltr">
 Udon is primarily used as a replacement for [https://docs.unity3d.com/ScriptReference/MonoBehaviour.html MonoBehaviors] in Unity. Udon is designed to securely interface with the VRChat platform in a sandboxed environment, with a select set of approved operations to perform various actions, which can optionally be synced across the network. Udon covers a wide range of native C# and Unity operations, as well as VRChat specific operations that can be used to build advanced [[Special:MyLanguage/worlds|worlds]] and experiences in VRChat.
