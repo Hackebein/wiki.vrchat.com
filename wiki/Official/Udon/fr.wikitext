@@ -11,9 +11,8 @@ Udon permet aux utilisateurs d'utiliser l'interface '''Udon Node Graph''' pour l
 
 Udon est principalement utilisé pour remplacer les [https://docs.unity3d.com/ScriptReference/MonoBehaviour.html MonoBehaviors] dans Unity. Udon est conçu pour interagir de manière sécurisée avec la plateforme VRChat dans un environnement en bac à sable, avec un ensemble sélectionné d'opérations approuvées permettant d'effectuer diverses actions, qui peuvent éventuellement être synchronisées sur le réseau. Udon couvre un large éventail d'opérations natives C# et Unity, ainsi que des opérations spécifiques à VRChat qui peuvent être utilisées pour créer des [[Special:MyLanguage/worlds|mondes]] et des expériences avancés dans VRChat.
 
-<div lang="en" dir="ltr" class="mw-content-ltr">
-== History ==
-</div>
+<span id="History"></span>
+== Historique ==
 
 <div lang="en" dir="ltr" class="mw-content-ltr">
 Udon Toolkit was originally announced on a blog post<ref>[https://medium.com/@vrchat/vrchat-node-graph-playmaker-and-soon-1a958672688d 'VRChat “Node Graph”, Playmaker, and Soon™'; retrieved September 6, 2024.]</ref> on {{Date|June 20, 2018}} and introduced as the "VRChat Node Graph", and was additionally discussed during a [[Special:MyLanguage/Developer Update|Developer Update]] video<ref>[https://www.youtube.com/watch?v=sst9GZAZBDU 'VRChat Developer Update #4' on YouTube; retrieved September 6, 2024.]</ref> on {{Date|June 26, 2018}} to replace the ''"Playmaker"'' toolkit, on early versions of the world SDK.
