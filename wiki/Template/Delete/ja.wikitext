@@ -1,7 +1,7 @@
 <noinclude><languages/></noinclude><includeonly>{{Noticebox
 |template=Delete{{#if:{{{variant|}}}|/{{{variant|}}}|}}
 |image=Icons_Delete.png
-|title=<span class="mw-translate-fuzzy">このページは[[Special:MyLanguage/:Category:Pages Marked for Deletion|削除対象]]になりました。</span>
+|title=このページは[[Special:MyLanguage/:Category:Pages Marked for Deletion|削除対象]]になりました。
 |description=このページは削除タグが付けられたため、Wikiのモデレーターによって巡回されたのち、内容が削除されたり、他のページに統合されたりする可能性があります。<br/>{{Reason|{{{1|}}}|{{{2|}}}|required=1}}
 |border-color=#160707
 |background-color=#260707}}{{#ifeq: {{{nocat}}} | 1 |  | [[Category:Pages marked for deletion{{#translation:}}]]}}</includeonly><noinclude>
