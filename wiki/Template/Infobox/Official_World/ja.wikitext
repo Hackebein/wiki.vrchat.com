@@ -48,7 +48,7 @@
         <data><label>タグ</label><default>…</default></data>
         <data><label><span lang="en" dir="ltr" class="mw-content-ltr">Listing</span></label><default>…</default></data>
         <data><label>コンテンツ</label><default>…</default></data>
-        <data source="languages"><label><span lang="en" dir="ltr" class="mw-content-ltr">Languages</span></label></data>
+        <data source="languages"><label>言語</label></data>
         <data source="id"><label><span lang="en" dir="ltr" class="mw-content-ltr">World Link</span></label>
            <format>{{World link|{{{id}}}|{{{id}}}}}</format></data>
     </group>
