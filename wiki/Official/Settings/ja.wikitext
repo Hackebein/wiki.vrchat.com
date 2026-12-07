@@ -166,7 +166,7 @@ Change [[Special:MyLanguage/HUD|HUD]] detail level.<br>
 {| class="wikitable"
 !名前
 !値
-!<span lang="en" dir="ltr" class="mw-content-ltr">Tooltip</span>
+!ツールチップ
 |-
 |<span lang="en" dir="ltr" class="mw-content-ltr">Chatbox Function</span>
 |<span lang="en" dir="ltr" class="mw-content-ltr">Clear Chatbox, New message</span>
@@ -225,7 +225,7 @@ Change chatbox visibility<br>
 {| class="wikitable"
 !名前
 !値
-!<span lang="en" dir="ltr" class="mw-content-ltr">Tooltip</span>
+!ツールチップ
 |-
 |<span lang="en" dir="ltr" class="mw-content-ltr">Screen Brightness</span>
 |0-100%
@@ -246,7 +246,7 @@ Change chatbox visibility<br>
 {| class="wikitable"
 !名前
 !値
-!<span lang="en" dir="ltr" class="mw-content-ltr">Tooltip</span>
+!ツールチップ
 |-
 |<span lang="en" dir="ltr" class="mw-content-ltr">Color Filters</span>
 |オン/オフ
@@ -284,7 +284,7 @@ Select the color filter you would like to apply<br>
 {| class="wikitable"
 !名前
 !値
-!<span lang="en" dir="ltr" class="mw-content-ltr">Tooltip</span>
+!ツールチップ
 |-
 |<span lang="en" dir="ltr" class="mw-content-ltr">Holoport Locomotion ''[VR]''</span>
 |オン/オフ
@@ -314,7 +314,7 @@ Choose movement style and tunneling to reduce motion sickness.<br>
 |+[VRのみ]
 !名前
 !値
-!<span lang="en" dir="ltr" class="mw-content-ltr">Tooltip</span>
+!ツールチップ
 |-
 |<span lang="en" dir="ltr" class="mw-content-ltr">User Real Height</span>
 |<span lang="en" dir="ltr" class="mw-content-ltr">(3'0"-8'0" ft)/({{formatnum:0.81}}m-{{formatnum:2.44}}m)</span>
@@ -335,7 +335,7 @@ Toggle avatar measurement between height-based and arm-based
 |+<span lang="en" dir="ltr" class="mw-content-ltr">[VR Only] [At least one full body tracker must be on]</span>
 !名前
 !値
-!<span lang="en" dir="ltr" class="mw-content-ltr">Tooltip</span>
+!ツールチップ
 |-
 |<span lang="en" dir="ltr" class="mw-content-ltr">Allow FullBody Tracking FBT</span>
 |オン/オフ
@@ -380,7 +380,7 @@ Changes to FBT Spine Mode will alter how your spine IK behaves with full body tr
 |+[VRのみ]
 !<span lang="en" dir="ltr" class="mw-content-ltr">Name</span>
 !値
-!<span lang="en" dir="ltr" class="mw-content-ltr">Tooltip</span>
+!ツールチップ
 |-
 |<span lang="en" dir="ltr" class="mw-content-ltr">Allow Horizon Adjust</span>
 |オン/オフ
@@ -413,7 +413,7 @@ Horizon Adjust may cause EXTREME VERTIGO! It's recommended to combine with other
 {| class="wikitable"
 !名前
 !値
-!<span lang="en" dir="ltr" class="mw-content-ltr">Tooltip</span>
+!ツールチップ
 |-
 |FPS
 |<span lang="en" dir="ltr" class="mw-content-ltr">Varies</span>
