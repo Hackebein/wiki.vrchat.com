@@ -58,7 +58,7 @@ Contacts only interact when a sender and receiver share at least one matching co
 [[VRChat SDK|SDK]]にはいくつかの組み込みタグが用意されています<ref>[https://creators.vrchat.com/common-components/contacts/built-in-contact-tags 組み込みタグの一覧]</ref>.
 
 <span id="Debugging"></span>
-=== デバッグ ===
+=== デバッグをする ===
 
 Unityではギズモが有効になっておりContactまたはその親オブジェクトのいずれかが選択されている場合にContactギズモが表示されます、またVRChatではテスト中にAvatar Dynamicsオーバーレイを使用してContactsやPhysBonesを視覚的に確認することもできます。
 
