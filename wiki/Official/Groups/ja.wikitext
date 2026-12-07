@@ -362,57 +362,7 @@ A user with the appropriate permission can send an announcement from the Quick M
 <span id="List_of_.0000_groups"></span>
 == .0000のショートコードを持つグループ一覧 ==
 
-<div class="mw-translate-fuzzy">
-{| class="wikitable"
-!名称
-!ショートコード
-!概要
-|-
-|Official VRChat Twitch Streams
-|[https://vrc.group/VRCSTR.0000 VRCSTR.0000]
-|VRChat 開発者ストリームの公式グループである。
-|-
-|Steel'n'Gold
-|[https://vrc.group/SNG.0000 SNG.0000]
-|盗賊団が平和な町 Copper Bend に侵攻している。彼らに加担するか、それとも武器を手に町の財宝を守るか。フィードバックは第2リンクより共有可能。
-|-
-|VRChat Community Testers
-|[https://vrc.group/TESTER.0000 TESTER.0000]
-|VRChat 公式コミュニティテスタープログラムのグループである。メンバーは必ずしも VRChat の従業員ではない。
-|-
-|VRChat Crowdin Proofreaders
-|[https://vrc.group/VRCTLP.0000 VRCTLP.0000]
-|VRChat のコミュニティ校正者向けグループである。メインアプリケーションに反映されるすべての翻訳のレビューおよび承認を担当する。
-|-
-|VRChat Crowdin Translators
-|[https://vrc.group/VRCTL.0000 VRCTL.0000]
-|VRChat の Crowdin 翻訳コミュニティ向けの参加自由なグループである。世界中の多くの非英語圏ユーザーに向け、VRChat の多言語対応に尽力している。
-|-
-|VRChat Open Beta
-|[https://vrc.group/BETA.0000 BETA.0000]
-|VRChat オープンベータテスター向けの公式グループである。グループインスタンスを通じて、オープンベータ上で他のユーザーと交流することができる。
-|-
-|VRChat Quality Assurance
-|[https://vrc.group/VRCQA.0000 VRCQA.0000]
-|VRChat QA チームの公式テストグループである。
-|-
-|VRChat Team
-|[https://vrc.group/VRCHAT.0000 VRCHAT.0000]
-|VRChat チームメンバーの公式グループである。
-|-
-|VRChat Wiki Team
-|[https://vrc.group/VRWIKI.0000 VRWIKI.0000]
-|VRChat Wiki 公式コントリビューターチームのメンバー向けグループである。メンバーは必ずしも VRChat の従業員ではない。
-|-
-|VRChat Playtours
-|<private>.0000
-|VRChat Playtours のグループである。
-|-
-|Instance Capacity Stress Tests
-|[https://vrc.group/MAXCAP.0000 MAXCAP.0000]
-|きわめて高い収容人数のインスタンスをテストするためのグループである。
-|}
-</div>
+作成されたすべてのグループにはショートコードが割り当てられてその末尾には自動生成された4桁の識別コードが付与されます、グループは、短縮リンク用ドメインである<code>vrc.group</code>を通じてショートコードを使って共有できます、例えば<nowiki>https://vrc.group/VRCHAT.0000</nowiki></code>のような形式です、<code>.0000</code>を含む識別コードはVRChatチームが'公式'グループ用に予約しています。
 
 {| class="wikitable"
 !名前
