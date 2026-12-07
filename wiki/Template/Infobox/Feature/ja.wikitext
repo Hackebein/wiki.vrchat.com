@@ -35,12 +35,12 @@
             }}
             {{#if: {{{branch_announcement_date}}} |
                 <section>
-                    <label><span lang="en" dir="ltr" class="mw-content-ltr">Announcement</span></label>
+                    <label>発表</label>
                     <data source="branch_announcement_date">
-                        <label><span lang="en" dir="ltr" class="mw-content-ltr">Date</span></label>
+                        <label>日付</label>
                         <format>{{Date|{{{branch_announcement_date}}}}}</format>
                     </data>
-                    <data source="branch_announcement_link"><label><span lang="en" dir="ltr" class="mw-content-ltr">Link</span></label></data>
+                    <data source="branch_announcement_link"><label>リンク</label></data>
                 </section>
             }}
         </panel>
