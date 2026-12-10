@@ -22,7 +22,7 @@
 | {{#ifeq: {{{status|}}} | archived
 | <span lang="en" dir="ltr" class="mw-content-ltr">Archived – Asset is preserved for historical purposes but is not in active use.</span>
 | {{#ifeq: {{{status|}}} | unknown
-| <span lang="en" dir="ltr" class="mw-content-ltr">Unknown – Status is unknown.</span>
+| 不明 – ステータスは不明です
 <!-- Fallback -->  
 | {{{status}}}}}
 }}}}}}}}}}</format>
