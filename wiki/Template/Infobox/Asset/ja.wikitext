@@ -14,7 +14,7 @@
         <format>{{#ifeq: {{{status|}}} | maintained
 | <span lang="en" dir="ltr" class="mw-content-ltr">Actively Maintained – Asset is regularly updated with new features and bug fixes.</span>
 | {{#ifeq: {{{status|}}} | maintenance
-| <span lang="en" dir="ltr" class="mw-content-ltr">Maintenance Mode – Asset only receives critical bug fixes, but no new features.</span>
+| メンテナンスモード – アセットには重大なバグ修正のみが適応され、新規機能は追加されません。
 | {{#ifeq: {{{status|}}} | deprecated
 | 非推奨 – アセット使用が推奨されなくなっており、より新しい代替物に置き換えられる場合があります。
 | {{#ifeq: {{{status|}}} | abandoned
