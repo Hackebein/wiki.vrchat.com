@@ -12,7 +12,7 @@
     <data source="status">
         <label>ステータス</label>
         <format>{{#ifeq: {{{status|}}} | maintained
-| <span lang="en" dir="ltr" class="mw-content-ltr">Actively Maintained – Asset is regularly updated with new features and bug fixes.</span>
+| 集中的にメンテナンス中 – アセットは新機能の追加やバグ修正を含む定期的な更新が行われています。
 | {{#ifeq: {{{status|}}} | maintenance
 | メンテナンスモード – アセットには重大なバグ修正のみが適応され、新規機能は追加されません。
 | {{#ifeq: {{{status|}}} | deprecated
