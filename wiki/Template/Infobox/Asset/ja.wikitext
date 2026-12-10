@@ -20,7 +20,7 @@
 | {{#ifeq: {{{status|}}} | abandoned
 | <span lang="en" dir="ltr" class="mw-content-ltr">Abandoned – Asset is no longer maintained and may not be functional.</span>
 | {{#ifeq: {{{status|}}} | archived
-| <span lang="en" dir="ltr" class="mw-content-ltr">Archived – Asset is preserved for historical purposes but is not in active use.</span>
+| アーカイブ済み – アセットは過去の記録の資料として保存されていますが、現在は使用されていません。
 | {{#ifeq: {{{status|}}} | unknown
 | 不明 – ステータスは不明です
 <!-- Fallback -->  
