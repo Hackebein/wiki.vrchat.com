@@ -18,7 +18,7 @@
 | {{#ifeq: {{{status|}}} | deprecated
 | <span lang="en" dir="ltr" class="mw-content-ltr">Deprecated – Asset is no longer recommended for use and may be replaced by a newer alternative.</span>
 | {{#ifeq: {{{status|}}} | abandoned
-| <span lang="en" dir="ltr" class="mw-content-ltr">Abandoned – Asset is no longer maintained and may not be functional.</span>
+| 放棄済み – アセットはメンテナンスされておらず、正常に動作しない場合があります。
 | {{#ifeq: {{{status|}}} | archived
 | アーカイブ済み – アセットは過去の記録の資料として保存されていますが、現在は使用されていません。
 | {{#ifeq: {{{status|}}} | unknown
