@@ -212,7 +212,7 @@ Unity's Animator system uses floats on the backend for all parameter types, whil
 |<span lang="en" dir="ltr" class="mw-content-ltr">Any Int value that isn't 0 sets bool to True</span>
 |-
 |Int → Int
-|<span lang="en" dir="ltr" class="mw-content-ltr">Expected Behaviour</span>
+|期待される動作
 |-
 |Int → Float
 |<span lang="en" dir="ltr" class="mw-content-ltr">Straight Conversion: e.g. Int = 2 → Float = 2.0</span>
