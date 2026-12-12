@@ -1,29 +1,40 @@
 {{DISPLAYTITLE:Categorizing Generative AIs}}
-
 __INDEX__
 
 == Disclaimer ==
 * This article is subject to change.
 * この記事名は暫定的なものである。
 
-== AIの温度感の調査 ==
+== 生成AIの利用に関する意識調査 ==
 
-日本時間2026年10月8日、VRChatは[[Ask Forum|公式フォーラム]]にスレッドを作成した<ref name="forum-official-49058">https://ask.vrchat.com/t/regarding-ai-usage-on-vrchat/49058</ref>。同スレッドの中では、[[Legal & Guidelines|Community Guideline]]において即時有効となる誤解を招くワールドスレッドの禁止、及び締切が15日までのアンケートが取られることなどが公表された。
+日本時間2026年10月8日、VRChatは[[Ask Forum|公式フォーラム]]にスレッドを作成した<ref name="forum-official-49058">https://ask.vrchat.com/t/regarding-ai-usage-on-vrchat/49058</ref>。同スレッドの中では、[[Legal & Guidelines|Community Guideline]]において誤解を招くワールドサムネイルのが即時禁止されること、及び締切が15日までのアンケートが取られることなどが公表された。
 
 日本時間2026年10月29日、VRChatは公式フォーラムにアンケート結果をまとめるスレッドを作成した<ref name="forum-official-49178">https://ask.vrchat.com/t/where-were-landing-on-ai-in-vrchat/49178</ref>。その中では、ワールドに対するLike/Dislikeが導入されたことや、<blockquote>'''''We’re not adding an “AI-generated” label or AI filters.'''''</blockquote><ref group="注">太字・斜体は原文のまま</ref>といった方針が示された。
-また、アンケートの約2万回答のうち、約95%が「AIが制作したコンテンツに何らかのタグ付けを求めている」と発表された。これは後に、"Elephant in the room"<ref group="注">本来の意味は、「'''明らかな'''問題であるのに見てみぬふりをすること」を意味する成句。</ref>であるとしてVRChatを揶揄する材料へと発展していった。
+また、アンケートの約2万回答のうち、約95%が「AIが制作したコンテンツに何らかのタグ付けを求めている」と発表された。これは後に、"Elephant in the room"<ref group="注">本来の意味は、「'''明らかな'''問題であるのに見てみぬふりをすること」を意味する成句。</ref>であるとしてVRChatを揶揄する材料へと発展していった<ref>https://ask.vrchat.com/t/vrchat-needs-an-enforced-ai-tag/49198</ref><ref>https://ask.vrchat.com/t/latest-announcement-was-really-bad/49196/28</ref>。
 
-== 年末イベント with bbno$ ==
+== 劇的な方針転換 ==
+=== bbno$ とのコラボレーションを行った年末イベント ===
+
 時系列の前後を詳細にするため、分単位の時刻がわかるものは分単位まで記載している。日時は全て日本標準時。敬称略。
 
-* 2026年12月10/11日 VRChatが主催する年末イベントについて、bbno$とのコラボレーションを発表<ref>https://x.com/dboi22419/status/2131497393946562932</ref>。Google DeepMind社のSynth ID<ref group="注">ChatGPTなどの生成AIモデルにおいて、自動的に付与される電子透かし ([[wikipedia:AI_watermarking|Wikipedia英語版の解説]])</ref>が検出されたとして話題になる<ref>https://www.reddit.com/r/VRchat/comments/1yhvioh/</ref>。
+* 2026年12月10/11日 VRChatが主催する年末イベントについて、bbno$とのコラボレーションを発表<ref>https://x.com/dboi22419/status/2131497393946562932</ref>。Google DeepMind社のSynth ID<ref group="注">ChatGPTなどを通じて呼び出した画像生成AIが画像を生成する工程で、自動的に付与される電子透かし ([[wikipedia:AI_watermarking|Wikipedia英語版の解説]])</ref>が検出されたとして話題になる<ref>https://www.reddit.com/r/VRchat/comments/1yhvioh/</ref>。
 * 2026年12月11日午前2時1分 bbno$とのコラボレーションが[改めて: citation needed]発表される<ref>https://x.com/VRChat/status/2131071784569213380</ref>。
 * 2026年12月11日午後12時14分 bbno$ がVRChatに対して名指しで批判<ref>https://x.com/bbnomula/status/2131226184126275723</ref>。
 * 2026年12月12日午前4時20分 VRChatが公式Twitterで声明を発表<ref name="official-tweet">https://x.com/VRChat/status/2131469064165818369</ref>。その中で、「''bbno$の件は〔VRChatの〕広報チームがプロモーション用の素材の背景を削除するためにChatGPTを使用したことが原因だ''」「''あなた方は私達に対し、生成AIについて明確であることを望んできた''」（参考訳）と発表した。
-* 2026年12月12日午前5時10分 bbno$が<blockquote>real art > ai art. respect</blockquote>と同意する<ref>https://x.com/bbnomula/status/2131481840208773524</ref>。
+* 2026年12月12日午前5時10分 bbno$が<blockquote>real art > ai art. respect</blockquote>と肯定的な反応を示した<ref>https://x.com/bbnomula/status/2131481840208773524</ref>。
 * 2026年12月12日午前6時29分 [[SDK|World SDK]] 3.10.7が公開された<ref name="world-sdk-3.10.7-release-page">https://github.com/vrchat/packages/releases/tag/3.10.7</ref>。
 
-一連の出来事によって、公式フォーラムで発表されていた<ref name="forum-official-49178" /><blockquote>'''''We’re not adding an “AI-generated” label or AI filters.'''''</blockquote>という方針のうち、タグを追加しないという部分は覆ることとなった。
+一連の出来事を通じて、公式フォーラムで発表されていた<ref name="forum-official-49178" /><blockquote>'''''We’re not adding an “AI-generated” label or AI filters.'''''</blockquote>という方針のうち、タグを追加しないという部分は覆ることとなった。
+
+=== 考え方の転換 ===
+
+<code>ai_other</code> タグは、'''執筆時点では'''以下の意味を持つ<ref name="docs-disclosure" />。
+
+<blockquote>
+AI was used for something else, such as translations, in-world text, testing or AI-made editor tools.
+</blockquote>
+
+しかし、これは2026年10月29日に発表された「考え方」<ref name="forum-official-49178" />とは明白に異なる。10月の「考え方」はtranslationやAI-made editor toolsをそれぞれカテゴリ1, 3, 4と定義し、問題ないと考える範囲としていた<ref name="forum-official-49178" />。
 
 == 発表された変更 ==
 
@@ -32,7 +43,7 @@ __INDEX__
 *** 自動的な検知も試みると表明。
 ** [[SDK|World SDK]]でAIのタグ付けを行う機能を追加すると発表。
 *** World SDK 3.10.7からは新規にアップロードされるワールドについてどのような方面で生成AIが使用されたかの説明を求めるようになった<ref>https://creators.vrchat.com/releases/release-3-10-7/</ref>。
-*** (upcoming) World SDK 3.11.0からのバージョンでは、自動化する場合においても説明がない場合にはアップロードが失敗するとされている<ref>https://creators.vrchat.com/worlds/ai-usage-disclosure</ref>。
+*** (upcoming) World SDK 3.11.0からのバージョンでは、自動化する場合においても説明がない場合にはアップロードが失敗するとされている<ref name="docs-disclosure">https://creators.vrchat.com/worlds/ai-usage-disclosure</ref>。
 
 == 注釈 ==
 <references group="注" />
