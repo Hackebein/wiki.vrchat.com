@@ -1,0 +1,32 @@
+{{DISPLAYTITLE:Categorizing Generative AIs}}
+
+__INDEX__
+
+== Disclaimer ==
+* This article is subject to change.
+* この記事名は暫定的なものである。
+
+== 歴史 ==
+時系列の前後を詳細にするため、分単位の時刻がわかるものは分単位まで記載している。日時は全て日本標準時。敬称略。
+
+* 2026年12月10/11日 VRChatが主催する年末イベントについて、bbno$とのコラボレーションを発表<ref>https://x.com/dboi22419/status/2131497393946562932</ref>。Google DeepMind社のSynth ID<ref group="注">ChatGPTなどの生成AIモデルにおいて、自動的に付与される電子透かし ([[wikipedia:AI_watermarking|Wikipedia英語版の解説]])</ref>が検出されたとして話題になる<ref>https://www.reddit.com/r/VRchat/comments/1yhvioh/</ref>。
+* 2026年12月11日午前2時1分 bbno$とのコラボレーションが[改めて: citation needed]発表される<ref>https://x.com/VRChat/status/2131071784569213380</ref>。
+* 2026年12月11日午後12時14分 bbno$ がVRChatに対して名指しで批判<ref>https://x.com/bbnomula/status/2131226184126275723</ref>。
+* 2026年12月12日午前4時20分 VRChatが公式Twitterで声明を発表<ref name="official-tweet">https://x.com/VRChat/status/2131469064165818369</ref>。その中で、「''bbno$の件は〔VRChatの〕広報チームがプロモーション用の素材の背景を削除するためにChatGPTを使用したことが原因だ''」「''あなた方は私達に対し、生成AIについて明確であることを望んできた''」（参考訳）と発表した。
+* 2026年12月12日午前5時10分 bbno$が<blockquote>real art > ai art. respect</blockquote>と同意する<ref>https://x.com/bbnomula/status/2131481840208773524</ref>。
+* 2026年12月12日午前6時29分 [[SDK|World SDK]] 3.10.7が公開された<ref name="world-sdk-3.10.7-release-page">https://github.com/vrchat/packages/releases/tag/3.10.7</ref>。
+
+== 発表された変更 ==
+
+* 2026年12月12日<ref name="official-tweet" />: これらの変更は、「第一歩」とされている<ref name="official-tweet" />。
+** [[Avatar Marketplace]] に対して生成AIが制作したアバターをアップロードすることが禁止された。
+*** 自動的な検知も試みると表明。
+** [[SDK|World SDK]]でAIのタグ付けを行う機能を追加すると発表。
+*** World SDK 3.10.7からは新規にアップロードされるワールドについてどのような方面で生成AIが使用されたかの説明を求めるようになった<ref>https://creators.vrchat.com/releases/release-3-10-7/</ref>。
+*** (upcoming) World SDK 3.11.0からのバージョンでは、自動化する場合においても説明がない場合にはアップロードが失敗するとされている<ref>https://creators.vrchat.com/worlds/ai-usage-disclosure</ref>。
+
+== 注釈 ==
+<references group="注" />
+
+== 出典 ==
+<references />
