@@ -75,9 +75,8 @@ A low quality mirror usually mirrors the avatars around it at a lower resolution
 A transparent mirror usually reflects the avatars around it while acting like a window, showing what appears behind the mirror, and also having a faint reflection of world from the mirror's perspective. It requires a special set up, which is also available through transparent mirror prefabs from the community.
 </div>
 
-<div lang="en" dir="ltr" class="mw-content-ltr">
-== Performance issues ==
-</div>
+<span id="Performance_issues"></span>
+== パフォーマンスの問題 ==
 
 <div lang="en" dir="ltr" class="mw-content-ltr">
 Every object reflected in a mirror has to be rendered again, separately from what the user sees in the playable world. A mirror reflecting the whole world will double the performance cost of rendering the world. Occlusion culling does not work in mirror reflections, so a mirror facing a wall will still try to render everything behind the wall too.
