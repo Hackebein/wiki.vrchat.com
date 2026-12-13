@@ -246,16 +246,14 @@ Set [[Special:MyLanguage/Nameplates|nameplate]] visibility.<br>
 |-
 |カラーフィルター
 |フィルターなし、1型色覚、2型色覚、3型色覚、グレースケール、レトロLUT、犬
-|<div lang="en" dir="ltr" class="mw-content-ltr">
-Select the color filter you would like to apply<br>
-'''[None]''' No filter selected<br>
-'''[Protanopia]''' Red / Green Filter<br>
-'''[Deuteranopia]''' Green / Red Filter<br>
-'''[Tritanopia]''' Blue / Yellow Filter<br>
-'''[Grayscale]''' Monochrome Filter<br>
-'''[Retro LUT]''' I Live In The Past Filter<br>
-'''[Dog]''' Dog Filter
-</div>
+|適応する色覚サポートのフィルターを選択する<br>
+'''[なし]''' フィルターの選択なし<br>
+'''[1型色覚]''' 赤/緑のフィルター<br>
+'''[2型色覚]''' 緑/赤のフィルター<br>
+'''[3型色覚]''' 青/黄のフィルター<br>
+'''[グレースケール]''' モノクロのフィルター<br>
+'''[レトロLUT]''' 過去に生きているようなフィルター<br>
+'''[犬]''' 犬のフィルター
 |-
 |<span lang="en" dir="ltr" class="mw-content-ltr">Simulate Color Blindness</span>
 |オン/オフ
