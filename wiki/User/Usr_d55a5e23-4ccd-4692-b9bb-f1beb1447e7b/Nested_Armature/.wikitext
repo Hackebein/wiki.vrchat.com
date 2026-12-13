@@ -1,0 +1,14 @@
+(This article is subject to change.)
+
+'''Nested Armature'''とは、[[Special:MyLanguage/Avatars|アバター]]の中にネストされた形で存在するアーマチュアのことである。
+
+== 今わかっていること ==
+
+* Nested Armatureを使用すると、Animatorにおけるマッチング順が変化することがある<ref>[https://issuetracker.unity.com/issues/16921/not-all-animation-properties-are-accessible-when-a-prefab-with-an-avatar-model-contains-a-nested-copy-of-itself-with-a-renamed-gameobject Unity Issue Tracker - Not all animation properties are accessible when a prefab with an avatar model contains a nested copy of itself with a renamed GameObject]</ref>。Unityはこの仕様を同バグチケットで認めている。
+* [[Community:Modular Avatar|Modular Avatar]]は過去にNested Armature関連の問題に対処しようとした<ref>https://github.com/bdunderscore/modular-avatar/pull/1570</ref>。
+* [https://heartful-factory.booth.pm/items/6380336 VRC相棒ギミック 導入ツール] がNested Armatureに依存して動作している<ref>https://github.com/anatawa12/AvatarOptimizer/pull/1832</ref>。
+* VRChat [[SDK]]はNested Armatureをサポートしない<ref>https://creators.vrchat.com/releases/release-3-8-2/</ref>。
+
+== 出典 ==
+
+<references />
