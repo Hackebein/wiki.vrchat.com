@@ -44,9 +44,6 @@ Work has been discovered in [[VRChat SDK|World SDK]] 3.10.4, including [[Items|P
 
 "Avatar Part" has been discovered in [[VRChat SDK|Avatar SDK]] 3.10.4. Avatar Part has a separate Control Panel, like the Control Panels used to upload [[Worlds|worlds]] and [[Avatars|avatars]].<ref name="SDK3104" />
 
-=== Instance vibes ===
-"VIBES" is a translation string discovered in the VRChat's localization with the description of "Title for a new instance details modal to show the vibes tags for that instance under it"<ref name="vibes">[https://crowdin.com/editor/vrchat-application/19/en-pl?view=comfortable&filter=basic&value=0#145686 "Vibes"] on ''crowdin.com/project/vrchat-application''; retrieved September 4, 2026.</ref>. It's not used in the client or officially mentioned yet. It suggests new system of tagging options for specific instances.
-
 == Officially mentioned ==
 
 These are features that have been talked about or shared publicly by VRChat staff. They may be in development, but they do not yet have an Open Beta testing branch or a confirmed live release.
@@ -115,15 +112,9 @@ In a Unity forum thread on render pipeline strategy, a Unity staff member said U
 
 A {{Date|2026-07-16}} Developer Update described a forthcoming way to paste JPG, PNG, or clipboard images into VRChat as [[Prints]], [[Inventory#User Icons|user icons]], [[Stickers]], and [[Emojis]]. An image can be pasted as raw data, pasted as a file, or dragged and dropped. Stickers, user icons, and emojis are padded to a square with transparency by default; Prints keep their original shape. Portrait Prints are rotated automatically, with a separate control for further rotation. When the clipboard already holds image data, a Paste icon appears on the Quick Menu launch pad and does the same thing as Ctrl+V.<ref name="DU2026-07-16">[https://ask.vrchat.com/t/developer-update-16-july-2026/48702 "Developer Update - 16 July 2026"] on ''ask.vrchat.com''; dated July 16, 2026; retrieved August 13, 2026.</ref>
 
-=== Group Nameplate Banner ===
-
-Group management on the website is planned to gain a Group Nameplate Banner, a separate image from the existing group banner and used only on the group's nameplate. Groups that do not upload one keep using the existing banner. The upload flow includes a template.
-
-Two crop modes were described. Bottom-left Anchored pins the image's bottom-left corner so that a longer nameplate reveals more of the image without changing its scale. Centered scales the image to cover the banner, keeping a marked center square always visible while the rest can crop as the nameplate grows or shrinks.<ref name="DU2026-07-30">[https://ask.vrchat.com/t/developer-update-30-july-2026/48750 "Developer Update - 30 July 2026"] on ''ask.vrchat.com''; dated July 30, 2026; retrieved August 13, 2026.</ref>
-
 === Custom nameplate banners without a group ===
 
-VRChat also planned custom nameplate banners that can be uploaded individually, including by users who are not in a [[Groups|group]]. That change is scheduled to follow shortly after the 2026.3.1 launch rather than ship on day one.<ref name="DU2026-07-30" />
+VRChat also planned custom nameplate banners that can be uploaded individually, including by users who are not in a [[Groups|group]]. That change is scheduled to follow shortly after the 2026.3.1 launch rather than ship on day one.<ref name="DU2026-07-30">[https://ask.vrchat.com/t/developer-update-30-july-2026/48750 "Developer Update - 30 July 2026"] on ''ask.vrchat.com''; dated July 30, 2026; retrieved August 13, 2026.</ref>
 
 === Udon update ===
 
@@ -141,15 +132,9 @@ When a [[Avatar Dynamics#Contacts|contact]] receiver is hit by a sender with at 
 
 The extra parameters include the sender type, the local midpoint of the sender relative to the receiver, velocity and speed, the rate at which proximity is changing, and up to 16 boolean parameters for tags the sender shares with the receiver. If several senders contact the same receiver, the values represent the sender with the highest proximity. VRChat said the additions follow community feedback and are intended to replace workarounds used to derive the same information.<ref name="DU2026-08-13" />
 
-=== Material Contacts ===
-
-Material Contacts writes contact transforms into shader properties. When it is enabled on a receiver, the receiver can target up to four <code>MeshRenderer</code> components. Those renderers receive the world-space transform matrix of the receiver's four nearest contacting senders, and of the receiver itself.<ref name="DU2026-08-27">[https://ask.vrchat.com/t/developer-update-27-august-2026/48877 "Developer Update - 27 August 2026"] on ''ask.vrchat.com''; dated August 27, 2026; retrieved August 27, 2026.</ref>
-
-Contacts currently update at most 60 times per second. That cap is being removed, so contacts can update every frame above 60 FPS.<ref name="DU2026-08-27" />
-
 === Variable-width avatar parameters ===
 
-Synced avatar parameters use three types. Integers are 8-bit values from 0 to 255. Floats are 8-bit fixed-point values from −1.0 to 1.0. Booleans are 1-bit true or false.<ref name="DU2026-08-27" />
+Synced avatar parameters use three types. Integers are 8-bit values from 0 to 255. Floats are 8-bit fixed-point values from −1.0 to 1.0. Booleans are 1-bit true or false.<ref name="DU2026-08-27">[https://ask.vrchat.com/t/developer-update-27-august-2026/48877 "Developer Update - 27 August 2026"] on ''ask.vrchat.com''; dated August 27, 2026; retrieved August 27, 2026.</ref>
 
 Integer and float parameters will use a configurable number of bits. A lower bit width frees unused space in the 256-bit synced-parameter budget. A higher bit width allows integers above 255, or more float precision, and uses more of that budget. A 2-bit integer can replace several mutually exclusive boolean toggles. One example uses a 2-bit Outfit parameter (0 to 3) and a 4-bit EyeConstriction float. That setup uses 7 bits instead of 17. The inspector is subject to change.<ref name="DU2026-08-27" />
 
@@ -158,10 +143,6 @@ Integer and float parameters will use a configurable number of bits. A lower bit
 [[Soba]] remains in development toward a Closed Beta. VRChat described the language itself as "in good shape." The largest implemented change relative to [[Udon]] is non-behavior classes: plain classes that do not inherit from a behavior, whereas in Udon every piece of code must live on an UdonBehaviour. Also implemented are structs, interfaces, custom interfaces, static variables, nested types, and exception logs with a full stack trace of user code.
 
 Remaining work includes confirming that implemented behavior works in a real client, plus test coverage, editor tooling, validation, error messages, and documentation. VRChat did not give a Closed Beta date, saying it would rather under-promise after a March 2026 update that described the team as "hard at work" and then stretched five more months. Soba is designed to sit alongside Udon, not replace it.<ref name="DU2026-08-13" />
-
-=== Portal exclusion zones ===
-
-World creators currently choose to disable [[Portals]] completely, or to allow them anywhere except the player spawn area. Work in progress adds exclusion zones, which are areas where players cannot place portals.<ref name="CannyPortalDropZones">[https://feedback.vrchat.com/udon/p/world-request-designating-portal-drop-zones "World request: designating portal drop zones"] on ''feedback.vrchat.com''; retrieved August 31, 2026.</ref> The change is intended for games and other spaces where players should not walk into a dropped portal. More details are planned for an upcoming Developer Update.<ref name="Roadmap2026-08" />
 
 === Avatar optimizer ===
 
@@ -186,11 +167,6 @@ Challenges:
 * Visit X Worlds<ref name="crowdin130860">"Visit {0} Worlds", "Challenge description: When a player visit X number of worlds." - [https://crowdin.com/editor/vrchat-application/19#130860 Crowdin]</ref>
 * Try VRChat on Another Platform<ref>"Try VRChat on Another Platform", "Challenge description: When a player plays VRC on another platform" - [https://crowdin.com/editor/vrchat-application/19#130856 Crowdin]</ref>
 * Log in X Days in a Row<ref>"Log in {0} Days in a Row", "Challenge description: When a player logs in X number of days in a row." - [https://crowdin.com/editor/vrchat-application/19#130858 Crowdin]</ref>
-
-=== News ===
-
-[[File:Open_Beta_-_You_are_on_the_open_beta.mp4|thumb|You are on the open beta]]
-News is an in-client announcement system on the 2026.3.3 [[Open Beta]] branch as of build 1913 ({{Date|2026-09-15}}). News notifications appear in the [[Quick Menu]] and the [[Main Menu#Notifications|Notification Center]]. Opening the Quick Menu with unread news shows a carousel that can play videos. World-specific news can appear when visiting certain worlds. Content includes patch notes, store updates, and other announcements.<ref name="docs-2026-3-3-ob">[https://docs.vrchat.com/docs/vrchat-202633-open-beta "VRChat 2026.3.3 (OPEN BETA)"] on ''docs.vrchat.com''; dated September 15, 2026; retrieved September 19, 2026.</ref>
 
 === Discovery and social system improvements ===
 
