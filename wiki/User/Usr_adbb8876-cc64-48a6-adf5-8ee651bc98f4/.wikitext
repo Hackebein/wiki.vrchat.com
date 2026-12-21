@@ -21,7 +21,7 @@
     </div>
    </div>
    <div style="display: flex; align-items: center; gap: 0.5rem; margin-top: 1rem;">
-     <div style="margin-inline: -0.1rem;">[[File:Icons ShieldLevel Normal 25.png|none|frameless|28x28px]]</div>
+     <div style="margin-inline: -0.1rem; width: 28px; overflow: hidden;"><div style="width: 28px; transform: translateX(-28px); filter: drop-shadow(28px 0 0 #8143e6);">[[File:Icons ShieldLevel Normal 25.png|none|frameless|28x28px]]</div></div>
     <div style="line-height: 1.15;">
       <!-- TRUST RANK -->
       <div style="color: var(---card-title-color); font-weight: bold; text-transform: uppercase; font-size: 0.8rem;">Trust Rank</div>
