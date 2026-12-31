@@ -1,0 +1,7 @@
+<includeonly>{| class="wikitable navbox"
+|+
+![[{{{1}}}]]{{Templatelinks|Navbox/Event series}}
+|-
+|{{Event years|{{{1}}}}}
+|}
+{{#ifeq:{{#titleparts:{{PAGENAME}}|1}}|{{{1}}} {{Latest event|{{{1}}}}}||{{Quote|For the latest {{{1}}}, see [[{{{1}}} {{Latest event|{{{1}}}}}]].}}}}</includeonly><noinclude>Navbox for a yearly event series, such as <code><nowiki>{{Navbox/Event series|New Years Eve}}</nowiki></code>. The latest year comes from [[Template:Latest event]].[[Category:Templates]]</noinclude>
